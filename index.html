@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ES54FY4FP"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -10,174 +10,330 @@
   gtag('config', 'G-5ES54FY4FP');
 </script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Dra. Neila Tamashiro | Odontologia Especializada</title>
+<meta name="description" content="Dra. Neila Tamashiro, dentista em São Paulo: periodontia e retrações gengivais, implantes, odontologia estética e tratamento de DTM. Parcelamento em até 10x no cartão.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
-.hero-img {
-  background-image: url("https://images.unsplash.com/photo-1606813909355-c82ca5c2c11b?q=80&w=1920&auto=format&fit=crop");
-  background-size: cover;
-  background-position: center;
-  height: 45vh;
-  display: flex;
-  align-items: center;
+/* Layout: faixas claras alternadas, foto real da doutora no topo, consultório em galeria */
+:root{
+  --bg:#f5f9fa;          /* fundo frio, quase branco */
+  --surface:#ffffff;
+  --aqua:#a9d8d3;        /* a cor da parede da recepção */
+  --aqua-soft:#e3f2f0;
+  --ink:#1d4550;         /* azul-petróleo para textos e títulos */
+  --muted:#557079;
+  --lilac:#8e7cc3;       /* lilás que já era da marca */
+  --lilac-soft:#efebf8;
+  --wa:#1f9d55;
+  --line:#d6e6e8;
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"Figtree", "Segoe UI", Arial, sans-serif;
+  color-scheme:light;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+h3{font-size:1.25rem}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lilac)}
+.section{padding-block:72px}
+.section-head{display:grid;gap:12px;max-width:640px;margin-bottom:40px}
+.section-head p{color:var(--muted)}
 
-.hero-content {
-  max-width: 600px;
-  margin-left: 8%;
-  background: rgba(255,255,255,0.85);
-  padding: 30px;
-  border-radius: 16px;
-}
-</style>
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;text-decoration:none;font-size:1rem;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(29,69,80,.18)}
+.btn:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
 
-<style>
-body{
-  margin:0;
-  font-family:Arial, Helvetica, sans-serif;
-  background:#f2f7fb;
-  color:#2e2e2e;
-}
-header{
-  background:linear-gradient(135deg,#6fa8dc,#b39ddb);
-  color:white;
-  padding:60px 20px;
-  text-align:center;
-}
-header h1{font-size:2.6em;margin:0;}
-header p{font-size:1.2em;margin-top:10px;}
+/* topo */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(245,249,250,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font-family:var(--display);font-size:1.25rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.brand small{display:block;font-family:var(--body);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nav{display:flex;gap:22px;font-size:.95rem;font-weight:500}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+.topbar .btn{padding:10px 18px;font-size:.92rem}
 
-.container{max-width:1100px;margin:auto;padding:50px 20px;}
-h2{color:#8e7cc3;margin-bottom:25px;}
+/* hero */
+.hero{padding-block:56px 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.5rem)}
+.hero-text{display:grid;gap:22px;min-width:0}
+.hero-text .lead{font-size:1.15rem;color:var(--muted);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:28px 28px 28px 120px;aspect-ratio:1/1;object-fit:cover;width:100%;height:auto;box-shadow:0 24px 50px rgba(29,69,80,.16)}
+.hero-photo::before{content:"";position:absolute;inset:-18px -18px auto auto;width:60%;height:60%;background:var(--aqua);border-radius:28px;z-index:-1}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--aqua-soft);color:var(--ink);padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:500}
 
-.hero-img img{
-  width:100%;
-  border-radius:18px;
-  box-shadow:0 10px 30px rgba(0,0,0,0.15);
-}
+/* especialidades */
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.spec{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:10px;align-content:start}
+.spec p{color:var(--muted);font-size:.98rem}
+.spec ul{margin:4px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.spec .new{justify-self:start;background:var(--lilac-soft);color:var(--lilac);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.spec.highlight{border-color:var(--lilac)}
 
-.about{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:30px;
-  align-items:center;
-}
+/* DTM */
+.dtm{background:var(--ink);color:#fff}
+.dtm .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.dtm .eyebrow{color:var(--aqua)}
+.dtm-text{display:grid;gap:18px;min-width:0}
+.dtm-text p{color:#cfe3e6}
+.signs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.signs li{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;font-weight:500}
+.signs li span{flex:none;width:34px;height:34px;border-radius:50%;background:var(--aqua);color:var(--ink);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.dtm .note{font-size:.88rem;color:#a9c6cb}
+.dtm .btn-wa{justify-self:start}
 
-.about img{
-  width:100%;
-  border-radius:16px;
-}
+/* consultório */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery figure{margin:0;display:grid;gap:10px}
+.gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.gallery figcaption{font-size:.92rem;color:var(--muted)}
 
-.services{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:20px;
-}
+/* pagamento */
+.pay{background:var(--aqua-soft)}
+.pay .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;align-items:stretch}
+.pay-card{background:var(--surface);border-radius:20px;padding:32px;display:grid;gap:10px;align-content:start}
+.pay-card .big{font-family:var(--display);font-size:2.6rem;font-weight:600;color:var(--lilac);line-height:1}
+.pay-card p{color:var(--muted)}
 
-.service-box{
-  background:white;
-  padding:25px;
-  border-radius:16px;
-  border-top:5px solid #7fcfc4;
-  box-shadow:0 6px 18px rgba(0,0,0,.08);
-}
+/* local */
+.local .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.local-text{display:grid;gap:16px;min-width:0}
+.local-text address{font-style:normal;font-size:1.1rem;font-weight:500}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--aqua-soft);min-height:340px}
+.map iframe{display:block;width:100%;height:360px;border:0}
 
-.cta{
-  background:linear-gradient(135deg,#7fcfc4,#6fa8dc);
-  color:white;
-  padding:60px 20px;
-  border-radius:20px;
-  text-align:center;
-}
+/* chamada final */
+.cta{padding-block:72px;text-align:center}
+.cta .box{background:linear-gradient(135deg,var(--aqua) 0%,#c9c0e8 100%);border-radius:28px;padding:56px 24px;display:grid;gap:16px;justify-items:center}
+.cta p{color:var(--ink);max-width:46ch}
 
-.cta a{
-  display:inline-block;
-  margin-top:20px;
-  background:white;
-  color:#4a90a4;
-  padding:16px 36px;
-  border-radius:40px;
-  text-decoration:none;
-  font-weight:bold;
-  font-size:1.1em;
-}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
-.map iframe{
-  width:100%;
-  height:360px;
-  border:0;
-  border-radius:18px;
-}
+.wa-float{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:30}
+.wa-float svg{width:32px;height:32px}
 
-footer{
-  background:#e8f0f8;
-  padding:25px;
-  text-align:center;
-  font-size:.9em;
+@media (max-width:900px){
+  .nav{display:none}
+  .hero .wrap,.dtm .wrap,.local .wrap{grid-template-columns:1fr;gap:36px}
+  .hero-photo{order:-1;max-width:520px}
+  .specs{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery figure:first-child{grid-column:1 / -1}
+  .gallery figure:first-child img{aspect-ratio:4/3}
 }
-@media(max-width:768px){
-  .about{grid-template-columns:1fr;}
+@media (max-width:600px){
+  body{font-size:16px}
+  .section,.cta{padding-block:52px}
+  .topbar .btn span{display:none}
+  .specs,.pay .wrap{grid-template-columns:1fr}
+  .hero-photo::before{inset:-10px -10px auto auto}
 }
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
-
 <body>
 
-<header>
-  <h1>Dra. Neila Tamashiro</h1>
-  <p>Especialista em periodontia, implantes e odontologia estética. </p>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Dra. Neila Tamashiro<small>Odontologia especializada</small></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#dtm">DTM</a>
+      <a href="#consultorio">Consultório</a>
+      <a href="#pagamento">Pagamento</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5511999690805" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>Agendar</span>
+    </a>
+  </div>
 </header>
 
-<section class="hero-img">
-  <div class="hero-content">
-    <h1>Implantes Dentários com Segurança e Qualidade</h1>
-    <p>Sorriso natural, saudável e com acompanhamento profissional.</p>
+<main id="inicio">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow">Dentista em São Paulo</span>
+      <h1>Cuidado com a sua gengiva, o seu sorriso e a sua mordida</h1>
+      <p class="lead">Atendimento humanizado e sem pressa, com avaliação personalizada para entender o que é melhor para a sua saúde.</p>
+      <div class="hero-tags">
+        <span class="tag">Periodontia</span>
+        <span class="tag">Retrações gengivais</span>
+        <span class="tag">Implantes</span>
+        <span class="tag">Estética</span>
+        <span class="tag">DTM</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-wa" href="https://wa.me/5511999690805" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#especialidades">Ver especialidades</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/dra-neila-paciente.jpg" alt="Dra. Neila Tamashiro sorrindo ao lado de uma paciente na cadeira do consultório" width="1100" height="1086">
+    </div>
   </div>
 </section>
 
-<section class="container about">
-  <div>
-    <h2>Atendimento humanizado</h2>
-    <p>
-      Tratamentos odontológicos focados em saúde, estética e bem-estar.
-      Atendimento personalizado e com conexão real, entendendo o que é
-      o melhor para sua saúde com abordagem cuidadosa.
-    </p>
+<section class="section" id="especialidades" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Especialidades</span>
+      <h2>Tratamentos para cada fase do seu sorriso</h2>
+    </div>
+    <div class="specs">
+      <article class="spec">
+        <h3>Periodontia</h3>
+        <p>Tratamento e prevenção das doenças da gengiva e dos tecidos que sustentam os dentes.</p>
+        <ul>
+          <li>Retrações gengivais</li>
+          <li>Sangramento e inflamação da gengiva</li>
+          <li>Manutenção periodontal</li>
+        </ul>
+      </article>
+      <article class="spec">
+        <h3>Implantes dentários</h3>
+        <p>Reposição de dentes perdidos com planejamento individual, para mastigar e sorrir com segurança.</p>
+      </article>
+      <article class="spec">
+        <h3>Odontologia estética</h3>
+        <p>Cuidados para um sorriso harmonioso e natural, sempre com a saúde em primeiro lugar.</p>
+      </article>
+      <article class="spec highlight">
+        <span class="new">Novo</span>
+        <h3>DTM: Disfunções Temporomandibulares</h3>
+        <p>Avaliação e tratamento das alterações da articulação da mandíbula e dos músculos da mastigação.</p>
+        <a href="#dtm" style="font-weight:600;color:var(--lilac)">Conheça os sinais</a>
+      </article>
+      <article class="spec">
+        <h3>Prevenção e manutenção</h3>
+        <p>Limpeza, orientação de higiene e consultas de rotina para manter os resultados.</p>
+      </article>
+      <article class="spec">
+        <h3>Clínica geral e avaliação</h3>
+        <p>Uma avaliação completa para entender suas necessidades e montar o plano de tratamento.</p>
+      </article>
+    </div>
   </div>
-  <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09" alt="Dentista atendendo paciente">
 </section>
 
-<section class="container">
-  <h2>Serviços</h2>
-  <div class="services">
-    <div class="service-box">Periodontia</div>
-    <div class="service-box">Implantes Dentários</div>
-    <div class="service-box">Odontologia Estética</div>
-    <div class="service-box">Prevenção e Manutenção</div>
-    <div class="service-box">Clínica Geral</div>
-    <div class="service-box">Avaliação Odontológica</div>
+<section class="section dtm" id="dtm">
+  <div class="wrap">
+    <div class="dtm-text">
+      <span class="eyebrow">DTM · Disfunções Temporomandibulares</span>
+      <h2>Sente algum destes sinais?</h2>
+      <p>A DTM afeta a articulação que liga a mandíbula ao crânio e os músculos da mastigação. Muita gente convive com esses incômodos sem saber que eles podem ter relação com a boca.</p>
+      <p class="note">Esses sinais também podem ter outras causas. Só uma avaliação indica o que está acontecendo no seu caso.</p>
+      <a class="btn btn-wa" href="https://wa.me/5511999690805?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20DTM." target="_blank" rel="noopener">Agendar avaliação de DTM</a>
+    </div>
+    <ul class="signs">
+      <li><span>1</span>Zumbido nos ouvidos</li>
+      <li><span>2</span>Estalos ao abrir e fechar a boca</li>
+      <li><span>3</span>Dores ao abrir e fechar a boca</li>
+      <li><span>4</span>Cansaço ao mastigar</li>
+      <li><span>5</span>Diminuição auditiva</li>
+    </ul>
   </div>
 </section>
 
-<section class="container cta">
-  <h2>Agende sua consulta</h2>
-  <p>Fale diretamente pelo WhatsApp</p>
-  <a href="https://wa.me/5511999690805" target="_blank">Agendar agora</a>
+<section class="section" id="consultorio">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">O consultório</span>
+      <h2>Um espaço tranquilo para você se sentir em casa</h2>
+      <p>Recepção confortável, um cantinho do café e atendimento com hora marcada, sem correria.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+        <img src="img/recepcao.jpg" alt="Recepção do consultório com poltronas e parede verde-água" loading="lazy" width="1100" height="1467">
+        <figcaption>Recepção</figcaption>
+      </figure>
+      <figure>
+        <img src="img/cantinho-cafe.jpg" alt="Cantinho do café com máquina de cápsulas, água e quadro decorativo" loading="lazy" width="1000" height="1333">
+        <figcaption>Cantinho do café</figcaption>
+      </figure>
+      <figure>
+        <img src="img/fachada-predio.jpg" alt="Fachada do prédio do consultório na Av. Fagundes Filho" loading="lazy" width="1100" height="1467">
+        <figcaption>Fachada do prédio</figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
 
-<section class="container map">
-  <h2>Localização</h2>
-  <iframe src="https://www.google.com/maps?q=Av.%20Fagundes%20Filho,%20361,%20São%20Paulo&output=embed"></iframe>
+<section class="section pay" id="pagamento">
+  <div class="wrap">
+    <div class="pay-card">
+      <span class="eyebrow">Formas de pagamento</span>
+      <span class="big">até 10x</span>
+      <h3>no cartão, de acordo com o valor do tratamento</h3>
+      <p>Facilitamos o pagamento para você começar o tratamento sem apertar o orçamento.</p>
+    </div>
+    <div class="pay-card">
+      <span class="eyebrow">Convênios</span>
+      <h3>Atendimento particular</h3>
+      <p>Não atendemos convênios. Na avaliação, você recebe o plano de tratamento com os valores e as opções de parcelamento.</p>
+    </div>
+  </div>
 </section>
+
+<section class="section local" id="localizacao">
+  <div class="wrap">
+    <div class="local-text">
+      <span class="eyebrow">Localização</span>
+      <h2>Como chegar</h2>
+      <address>Av. Fagundes Filho, 361<br>São Paulo, SP</address>
+      <p style="color:var(--muted)">Estacionamento no próprio prédio.</p>
+      <a class="btn btn-ghost" style="justify-self:start" href="https://www.google.com/maps/search/?api=1&query=Av.+Fagundes+Filho,+361,+S%C3%A3o+Paulo" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <div class="map">
+      <iframe title="Mapa do consultório" loading="lazy" src="https://www.google.com/maps?q=Av.%20Fagundes%20Filho,%20361,%20S%C3%A3o%20Paulo&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="box">
+      <h2>Agende sua avaliação</h2>
+      <p>Fale direto pelo WhatsApp e escolha o melhor horário para você.</p>
+      <a class="btn btn-wa" href="https://wa.me/5511999690805" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
 
 <footer>
-© 2026 • Dra. Neila Tamashiro • Todos os direitos reservados
+  <div class="wrap">
+    <span>© 2026 Dra. Neila Tamashiro · Odontologia especializada</span>
+    <span>Av. Fagundes Filho, 361 · São Paulo, SP</span>
+  </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/5511999690805" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+</a>
 
 </body>
 </html>
-
-
-
-
-
